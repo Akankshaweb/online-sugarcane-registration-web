@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<!-- saved from url=(0039)http://localhost/Admin%20panel/home.php -->
+<html lang="mr" class="translated-ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="icon" type="image/png" sizes="16x16" href="http://localhost/Admin%20panel/plugins/images/favicon.png">
+    <title>ऑनलाइन ऊस नोंदणी</title>
+    <!-- Bootstrap Core CSS -->
+    <link href="./page5_files/bootstrap.min.css" rel="stylesheet">
+    <!-- Menu CSS -->
+    <link href="./page5_files/sidebar-nav.min.css" rel="stylesheet">
+    <!-- toast CSS -->
+    <link href="./page5_files/jquery.toast.css" rel="stylesheet">
+    <!-- morris CSS -->
+    <link href="./page5_files/morris.css" rel="stylesheet">
+    <!-- chartist CSS -->
+    <link href="./page5_files/chartist.min.css" rel="stylesheet">
+    <link href="./page5_files/chartist-plugin-tooltip.css" rel="stylesheet">
+    <!-- animation CSS -->
+    <link href="./page5_files/animate.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="./page5_files/style.css" rel="stylesheet">
+    <!-- color CSS -->
+    <link href="./page5_files/default.css" id="theme" rel="stylesheet">
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+<style type="text/css">.jqstooltip { position: absolute;left: 0px;top: 0px;visibility: hidden;background: rgb(0, 0, 0) transparent;background-color: rgba(0,0,0,0.6);filter:progid:DXImageTransform.Microsoft.gradient(startColorstr=#99000000, endColorstr=#99000000);-ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr=#99000000, endColorstr=#99000000)";color: white;font: 10px arial, san serif;text-align: left;white-space: nowrap;padding: 5px;border: 1px solid white;z-index: 10000;}.jqsfield { color: white;font: 10px arial, san serif;text-align: left;}</style><link type="text/css" rel="stylesheet" charset="UTF-8" href="./page5_files/m=el_main_css"></head>
+
+<body class="fix-header">
+    <!-- ============================================================== -->
+    <!-- Preloader -->
+    <!-- ============================================================== -->
+    <div class="preloader" style="display: none;">
+        <svg class="circular" viewBox="25 25 50 50">
+            <circle class="path" cx="50" cy="50" r="20" fill="none" stroke-width="2" stroke-miterlimit="10"></circle>
+        </svg>
+    </div>
+    <!-- ============================================================== -->
+    <!-- Wrapper -->
+    <!-- ============================================================== -->
+    <div id="wrapper">
+        <!-- ============================================================== -->
+        <!-- Topbar header - style you can find in pages.scss -->
+        <!-- ============================================================== -->
+        <nav class="navbar navbar-default navbar-static-top m-b-0">
+            <div class="navbar-header">
+                <div class="top-left-part">
+                    <!-- Logo -->
+                    <a class="logo" href="http://localhost/Admin%20panel/home.php">
+                        <!-- Logo icon image, you can use font-icon also --><b>
+                        
+                      </b></a><b>
+                </b></div><b>
+                <!-- /Logo -->
+                <ul class="nav navbar-top-links navbar-right pull-right">
+                    <li class="in">
+                        <form role="search" class="app-search hidden-sm hidden-xs m-r-10">
+                            <input type="text" placeholder="शोधा..." class="form-control" fdprocessedid="mhd9y"> <a href="http://localhost/Admin%20panel/home.php" class="active"><i class="fa fa-search"></i></a> </form>
+                    </li>
+                    <li>
+                    <div class="container">
+		<a href="http://localhost/AnushkaTY/index.php"><button id="logout" class=" btn-success pull-right" fdprocessedid="6djt5"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">बाहेर पडणे</font></font></button></a>
+		
+
+
+                    </div></li>
+                </ul>
+            </b></div><b>
+            <!-- /.navbar-header -->
+            <!-- /.navbar-top-links -->
+            <!-- /.navbar-static-side -->
+        </b></nav><b>
+        <!-- End Top Navigation -->
+        <!-- ============================================================== -->
+        <!-- Left Sidebar - style you can find in sidebar.scss  -->
+        <!-- ============================================================== -->
+        <div class="navbar-default sidebar" role="navigation">
+            <div class="slimScrollDiv" style="position: relative; overflow: hidden; width: auto; height: 100%;"><div class="sidebar-nav slimscrollsidebar" style="overflow: hidden; width: auto; height: 100%;">
+                <div class="sidebar-head">
+                    <h3><span class="fa-fw open-close"><i class="ti-close ti-menu"></i></span> <span class="hide-menu"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">नेव्हिगेशन</font></font></span></h3>
+                </div>
+                <ul class="nav in" id="side-menu">
+                    <li style="padding: 70px 0 0;">
+                        <a href="http://localhost/Admin%20panel/home.php" class="waves-effect active"><i class="fa fa-clock-o fa-fw" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">डॅशबोर्ड</font></font></a>
+                    </li>
+                    <li>
+                        <a href="http://localhost/Admin%20panel/customers.php" class="waves-effect"><i class="fa fa-user fa-fw" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">ग्राहक</font></font></a>
+                    </li>
+                    <li>
+                        <a href="http://localhost/Admin%20panel/register.php" class="waves-effect"><i class="fa fa-table fa-fw" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">नोंदणी</font></font></a>
+                    </li>
+                    <li>
+                        <a href="http://localhost/Admin%20panel/home.php" class="waves-effect active"><i class="fa fa-font fa-fw" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">प्रोफाइल</font></font></a>
+                    </li>
+                    <li>
+                        <a href="http://localhost/Admin%20panel/home.php" class="waves-effect active"><i class="fa fa-globe fa-fw" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">गुगल नकाशा</font></font></a>
+                    </li>
+                    <li>
+                        <a href="http://localhost/Admin%20panel/home.php" class="waves-effect active"><i class="fa fa-columns fa-fw" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">कोरे पान</font></font></a>
+                    </li>
+                    <li>
+                        <a href="http://localhost/Admin%20panel/404.php" class="waves-effect"><i class="fa fa-info-circle fa-fw" aria-hidden="true"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">त्रुटी 404</font></font></a>
+                    </li>
+
+                </ul>
+                <div class="center p-20">
+                     <a href="https://wrappixel.com/templates/ampleadmin/" target="_blank" class="btn btn-danger btn-block waves-effect waves-light"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">प्रो वर श्रेणीसुधारित करा</font></font></a>
+                 </div>
+            </div><div class="slimScrollBar" style="background: rgba(0, 0, 0, 0.3); width: 6px; position: absolute; top: 0px; opacity: 0.4; display: none; border-radius: 7px; z-index: 99; right: 1px; height: 869px;"></div><div class="slimScrollRail" style="width: 6px; height: 100%; position: absolute; top: 0px; display: none; border-radius: 7px; background: rgb(51, 51, 51); opacity: 0.2; z-index: 90; right: 1px;"></div></div>
+            
+        </div>
+        <!-- ============================================================== -->
+        <!-- End Left Sidebar -->
+        <!-- ============================================================== -->
+
+                <!-- ============================================================== -->
+        <!-- Page Content -->
+        <!-- ============================================================== -->
+        <div id="page-wrapper" style="min-height: 808px;">
+            <div class="container-fluid">
+                <div class="row bg-title">
+                    <div class="col-lg-3 col-md-4 col-sm-4 col-xs-12">
+                        <h4 class="page-title"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">डॅशबोर्ड</font></font></h4> </div>
+                    <div class="col-lg-9 col-sm-8 col-md-8 col-xs-12">
+                        <a href="https://wrappixel.com/templates/ampleadmin/" target="_blank" class="btn btn-danger pull-right m-l-20 hidden-xs hidden-sm waves-effect waves-light"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">प्रो वर श्रेणीसुधारित करा</font></font></a>
+                        <ol class="breadcrumb">
+                            <li><a href="http://localhost/Admin%20panel/home.php#"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">डॅशबोर्ड</font></font></a></li>
+                        </ol>
+                    </div>
+                    <!-- /.col-lg-12 -->
+                </div>
+                <!-- /.row -->
+                <!-- ============================================================== -->
+                <!-- Different data widgets -->
+                <!-- ============================================================== -->
+                <!-- .row -->
+                <div class="row">
+                    <div class="col-lg-4 col-sm-6 col-xs-12">
+                        <div class="white-box analytics-info">
+                            <h3 class="box-title"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">एकूण भेट</font></font></h3>
+                            <ul class="list-inline two-part">
+                                <li>
+                                    <div id="sparklinedash"><canvas width="67" height="30" style="display: inline-block; width: 67px; height: 30px; vertical-align: top;"></canvas></div>
+                                </li>
+                                <li class="text-right"><i class="ti-arrow-up text-success"></i> <span class="counter text-success"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">६५९</font></font></span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 col-xs-12">
+                        <div class="white-box analytics-info">
+                            <h3 class="box-title"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">एकूण ग्राहक</font></font></h3>
+                            <ul class="list-inline two-part">
+                                <li>
+                                    <div id="sparklinedash2"><canvas width="67" height="30" style="display: inline-block; width: 67px; height: 30px; vertical-align: top;"></canvas></div>
+                                </li>
+                                <li class="text-right"><i class="ti-arrow-up text-purple"></i> <span class="counter text-purple"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">100</font></font></span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 col-xs-12">
+                        <div class="white-box analytics-info">
+                            <h3 class="box-title"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">एकूण नोंदणी</font></font></h3>
+                            <ul class="list-inline two-part">
+                                <li>
+                                    <div id="sparklinedash3"><canvas width="67" height="30" style="display: inline-block; width: 67px; height: 30px; vertical-align: top;"></canvas></div>
+                                </li>
+                                <li class="text-right"><i class="ti-arrow-up text-info"></i> <span class="counter text-info"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">100</font></font></span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!--/.row -->
+                <!--row -->
+                <!-- /.row -->
+                <div class="row">
+                    <div class="col-md-12 col-lg-12 col-sm-12 col-xs-12">
+                        <div class="white-box">
+                            <h3 class="box-title"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">वार्षिक नोंदणी</font></font></h3>
+                            <ul class="list-inline text-right">
+                                <li>
+                                    <h5><i class="fa fa-circle m-r-5 text-info"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">मॅक</font></font></h5> </li>
+                                <li>
+                                    <h5><i class="fa fa-circle m-r-5 text-inverse"></i><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">खिडक्या</font></font></h5> </li>
+                            </ul>
+                            <div id="ct-visits" style="height: 405px;"><div class="chartist-tooltip" style="top: 42.3281px; left: -24px;"></div><svg xmlns:ct="http://gionkunz.github.com/chartist-js/ct" width="100%" height="100%" class="ct-chart-line" style="width: 100%; height: 100%;"><g class="ct-grids"><line x1="50" x2="50" y1="15" y2="370" class="ct-grid ct-horizontal"></line><line x1="263.42857142857144" x2="263.42857142857144" y1="15" y2="370" class="ct-grid ct-horizontal"></line><line x1="476.85714285714283" x2="476.85714285714283" y1="15" y2="370" class="ct-grid ct-horizontal"></line><line x1="690.2857142857142" x2="690.2857142857142" y1="15" y2="370" class="ct-grid ct-horizontal"></line><line x1="903.7142857142857" x2="903.7142857142857" y1="15" y2="370" class="ct-grid ct-horizontal"></line><line x1="1117.142857142857" x2="1117.142857142857" y1="15" y2="370" class="ct-grid ct-horizontal"></line><line x1="1330.5714285714284" x2="1330.5714285714284" y1="15" y2="370" class="ct-grid ct-horizontal"></line><line x1="1544" x2="1544" y1="15" y2="370" class="ct-grid ct-horizontal"></line><line y1="370" y2="370" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="340.4166666666667" y2="340.4166666666667" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="310.8333333333333" y2="310.8333333333333" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="281.25" y2="281.25" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="251.66666666666669" y2="251.66666666666669" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="222.08333333333334" y2="222.08333333333334" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="192.5" y2="192.5" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="162.91666666666666" y2="162.91666666666666" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="133.33333333333334" y2="133.33333333333334" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="103.75" y2="103.75" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="74.16666666666669" y2="74.16666666666669" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="44.583333333333314" y2="44.583333333333314" x1="50" x2="1544" class="ct-grid ct-vertical"></line><line y1="15" y2="15" x1="50" x2="1544" class="ct-grid ct-vertical"></line></g><g><g class="ct-series ct-series-a"><path d="M50,370L50,133.333C85.571,162.917,192.286,330.556,263.429,310.833C334.571,291.111,405.714,34.722,476.857,15C548,-4.722,619.143,172.778,690.286,192.5C761.429,212.222,832.571,123.472,903.714,133.333C974.857,143.194,1046,251.667,1117.143,251.667C1188.286,251.667,1259.429,143.194,1330.571,133.333C1401.714,123.472,1508.429,182.639,1544,192.5L1544,370Z" class="ct-area"></path><path d="M50,133.333C85.571,162.917,192.286,330.556,263.429,310.833C334.571,291.111,405.714,34.722,476.857,15C548,-4.722,619.143,172.778,690.286,192.5C761.429,212.222,832.571,123.472,903.714,133.333C974.857,143.194,1046,251.667,1117.143,251.667C1188.286,251.667,1259.429,143.194,1330.571,133.333C1401.714,123.472,1508.429,182.639,1544,192.5" class="ct-line"></path><line x1="50" y1="133.33333333333334" x2="50.01" y2="133.33333333333334" class="ct-point" ct:value="5"></line><line x1="263.42857142857144" y1="310.8333333333333" x2="263.43857142857144" y2="310.8333333333333" class="ct-point" ct:value="2"></line><line x1="476.85714285714283" y1="15" x2="476.8671428571428" y2="15" class="ct-point" ct:value="7"></line><line x1="690.2857142857142" y1="192.5" x2="690.2957142857142" y2="192.5" class="ct-point" ct:value="4"></line><line x1="903.7142857142857" y1="133.33333333333334" x2="903.7242857142857" y2="133.33333333333334" class="ct-point" ct:value="5"></line><line x1="1117.142857142857" y1="251.66666666666669" x2="1117.152857142857" y2="251.66666666666669" class="ct-point" ct:value="3"></line><line x1="1330.5714285714284" y1="133.33333333333334" x2="1330.5814285714284" y2="133.33333333333334" class="ct-point" ct:value="5"></line><line x1="1544" y1="192.5" x2="1544.01" y2="192.5" class="ct-point" ct:value="4"></line></g><g class="ct-series ct-series-b"><path d="M50,370L50,310.833C85.571,281.25,192.286,133.333,263.429,133.333C334.571,133.333,405.714,320.694,476.857,310.833C548,300.972,619.143,74.167,690.286,74.167C761.429,74.167,832.571,300.972,903.714,310.833C974.857,320.694,1046,133.333,1117.143,133.333C1188.286,133.333,1259.429,300.972,1330.571,310.833C1401.714,320.694,1508.429,212.222,1544,192.5L1544,370Z" class="ct-area"></path><path d="M50,310.833C85.571,281.25,192.286,133.333,263.429,133.333C334.571,133.333,405.714,320.694,476.857,310.833C548,300.972,619.143,74.167,690.286,74.167C761.429,74.167,832.571,300.972,903.714,310.833C974.857,320.694,1046,133.333,1117.143,133.333C1188.286,133.333,1259.429,300.972,1330.571,310.833C1401.714,320.694,1508.429,212.222,1544,192.5" class="ct-line"></path><line x1="50" y1="310.8333333333333" x2="50.01" y2="310.8333333333333" class="ct-point" ct:value="2"></line><line x1="263.42857142857144" y1="133.33333333333334" x2="263.43857142857144" y2="133.33333333333334" class="ct-point" ct:value="5"></line><line x1="476.85714285714283" y1="310.8333333333333" x2="476.8671428571428" y2="310.8333333333333" class="ct-point" ct:value="2"></line><line x1="690.2857142857142" y1="74.16666666666669" x2="690.2957142857142" y2="74.16666666666669" class="ct-point" ct:value="6"></line><line x1="903.7142857142857" y1="310.8333333333333" x2="903.7242857142857" y2="310.8333333333333" class="ct-point" ct:value="2"></line><line x1="1117.142857142857" y1="133.33333333333334" x2="1117.152857142857" y2="133.33333333333334" class="ct-point" ct:value="5"></line><line x1="1330.5714285714284" y1="310.8333333333333" x2="1330.5814285714284" y2="310.8333333333333" class="ct-point" ct:value="2"></line><line x1="1544" y1="192.5" x2="1544.01" y2="192.5" class="ct-point" ct:value="4"></line></g></g><g class="ct-labels"><foreignobject style="overflow: visible;" x="50" y="375" width="213.42857142857142" height="20"><span class="ct-label ct-horizontal ct-end" style="width: 213px; height: 20px" xmlns="http://www.w3.org/2000/xmlns/">2008</span></foreignobject><foreignobject style="overflow: visible;" x="263.42857142857144" y="375" width="213.42857142857142" height="20"><span class="ct-label ct-horizontal ct-end" style="width: 213px; height: 20px" xmlns="http://www.w3.org/2000/xmlns/">2009</span></foreignobject><foreignobject style="overflow: visible;" x="476.85714285714283" y="375" width="213.4285714285714" height="20"><span class="ct-label ct-horizontal ct-end" style="width: 213px; height: 20px" xmlns="http://www.w3.org/2000/xmlns/">2010</span></foreignobject><foreignobject style="overflow: visible;" x="690.2857142857142" y="375" width="213.42857142857144" height="20"><span class="ct-label ct-horizontal ct-end" style="width: 213px; height: 20px" xmlns="http://www.w3.org/2000/xmlns/">2011</span></foreignobject><foreignobject style="overflow: visible;" x="903.7142857142857" y="375" width="213.42857142857144" height="20"><span class="ct-label ct-horizontal ct-end" style="width: 213px; height: 20px" xmlns="http://www.w3.org/2000/xmlns/">2012</span></foreignobject><foreignobject style="overflow: visible;" x="1117.142857142857" y="375" width="213.42857142857133" height="20"><span class="ct-label ct-horizontal ct-end" style="width: 213px; height: 20px" xmlns="http://www.w3.org/2000/xmlns/">2013</span></foreignobject><foreignobject style="overflow: visible;" x="1330.5714285714284" y="375" width="213.42857142857156" height="20"><span class="ct-label ct-horizontal ct-end" style="width: 213px; height: 20px" xmlns="http://www.w3.org/2000/xmlns/">2014</span></foreignobject><foreignobject style="overflow: visible;" x="1544" y="375" width="30" height="20"><span class="ct-label ct-horizontal ct-end" style="width: 30px; height: 20px" xmlns="http://www.w3.org/2000/xmlns/">2015</span></foreignobject><foreignobject style="overflow: visible;" y="340.4166666666667" x="10" height="29.583333333333332" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">1k</span></foreignobject><foreignobject style="overflow: visible;" y="310.83333333333337" x="10" height="29.583333333333332" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">1.5k</span></foreignobject><foreignobject style="overflow: visible;" y="281.25" x="10" height="29.583333333333336" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">2k</span></foreignobject><foreignobject style="overflow: visible;" y="251.66666666666669" x="10" height="29.58333333333333" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">2.5k</span></foreignobject><foreignobject style="overflow: visible;" y="222.08333333333337" x="10" height="29.58333333333333" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">3k</span></foreignobject><foreignobject style="overflow: visible;" y="192.5" x="10" height="29.583333333333343" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">3.5k</span></foreignobject><foreignobject style="overflow: visible;" y="162.91666666666666" x="10" height="29.583333333333343" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">4k</span></foreignobject><foreignobject style="overflow: visible;" y="133.33333333333334" x="10" height="29.583333333333314" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">4.5k</span></foreignobject><foreignobject style="overflow: visible;" y="103.75" x="10" height="29.583333333333343" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">5k</span></foreignobject><foreignobject style="overflow: visible;" y="74.16666666666669" x="10" height="29.583333333333314" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">5.5k</span></foreignobject><foreignobject style="overflow: visible;" y="44.583333333333314" x="10" height="29.58333333333337" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">6k</span></foreignobject><foreignobject style="overflow: visible;" y="15" x="10" height="29.583333333333314" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">6.5k</span></foreignobject><foreignobject style="overflow: visible;" y="-15" x="10" height="30" width="30"><span class="ct-label ct-vertical ct-start" style="height: 30px; width: 30px" xmlns="http://www.w3.org/2000/xmlns/">7k</span></foreignobject></g></svg></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- ============================================================== -->
+                <!-- table -->
+                <!-- ============================================================== -->
+              
+                <!-- ============================================================== -->
+                <!-- chat-listing & recent comments -->
+                <!-- ============================================================== --><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
+                &lt;
+                    
+                    </font></font><!-- /.col -->
+                </div>
+            </div>
+            <!-- /.container-fluid -->
+            <footer class="footer text-center"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">2023 © online साखरपुडा नोंदणी.com</font></font></footer>
+        </b></div><b>
+        <!-- ============================================================== -->
+        <!-- End Page Content -->
+        <!-- ============================================================== -->
+    
+    <!-- ============================================================== -->
+    <!-- End Wrapper -->
+    <!-- ============================================================== -->
+    <!-- ============================================================== -->
+    <!-- All Jquery -->
+    <!-- ============================================================== -->
+    <script src="./page5_files/jquery.min.js.download"></script>
+    <!-- Bootstrap Core JavaScript -->
+    <script src="./page5_files/bootstrap.min.js.download"></script>
+    <!-- Menu Plugin JavaScript -->
+    <script src="./page5_files/sidebar-nav.min.js.download"></script>
+    <!--slimscroll JavaScript -->
+    <script src="./page5_files/jquery.slimscroll.js.download"></script>
+    <!--Wave Effects -->
+    <script src="./page5_files/waves.js.download"></script>
+    <!--Counter js -->
+    <script src="./page5_files/jquery.waypoints.js.download"></script>
+    <script src="./page5_files/jquery.counterup.min.js.download"></script>
+    <!-- chartist chart -->
+    <script src="./page5_files/chartist.min.js.download"></script>
+    <script src="./page5_files/chartist-plugin-tooltip.min.js.download"></script>
+    <!-- Sparkline chart JavaScript -->
+    <script src="./page5_files/jquery.sparkline.min.js.download"></script>
+    <!-- Custom Theme JavaScript -->
+    <script src="./page5_files/custom.min.js.download"></script>
+    <script src="./page5_files/dashboard1.js.download"></script>
+    <script src="./page5_files/jquery.toast.js.download"></script>
+
+
+    <lable id="uid"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
+				१				</font></font></lable>
+	
+	
+
+
+
+</b><div class="jq-toast-wrap top-right"><div class="jq-toast-single jq-has-icon jq-icon-warning" style="text-align: left; display: none;"><span class="jq-toast-loader jq-toast-loaded" style="-webkit-transition: width 3.1s ease-in;                       -o-transition: width 3.1s ease-in;                       transition: width 3.1s ease-in;                       background-color: #fff;"></span><span class="close-jq-toast-single"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">×</font></font></span><h2 class="jq-toast-heading"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ample admin मध्ये आपले स्वागत आहे</font></font></h2><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">पूर्वनिर्धारित वापरा किंवा सानुकूल स्थिती ऑब्जेक्ट निर्दिष्ट करा.</font></font></div></div><div id="goog-gt-tt" class="VIpgJd-yAWNEb-L7lbkb skiptranslate" style="border-radius: 12px; margin: 0 0 0 -23px; padding: 0; font-family: &#39;Google Sans&#39;, Arial, sans-serif;" data-id=""><div id="goog-gt-vt" class="VIpgJd-yAWNEb-hvhgNd"><div class=" VIpgJd-yAWNEb-hvhgNd-l4eHX-i3jM8c"><img src="./page5_files/24px.svg" width="24" height="24" alt=""></div><div class=" VIpgJd-yAWNEb-hvhgNd-k77Iif-i3jM8c"><div class="VIpgJd-yAWNEb-hvhgNd-IuizWc" dir="ltr">Original text</div><div id="goog-gt-original-text" class="VIpgJd-yAWNEb-nVMfcd-fmcmS VIpgJd-yAWNEb-hvhgNd-axAV1"></div></div><div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid ltr"><div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid-B7I4Od ltr" dir="ltr"><div class="VIpgJd-yAWNEb-hvhgNd-UTujCb">Rate this translation</div><div class="VIpgJd-yAWNEb-hvhgNd-eO9mKe">Your feedback will be used to help improve Google Translate</div></div><div class="VIpgJd-yAWNEb-hvhgNd-xgov5 ltr"><button id="goog-gt-thumbUpButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Good translation" aria-label="Good translation" aria-pressed="false"><span id="goog-gt-thumbUpIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7H2v13h16c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM7 18H4V9h3v9zm14-7l-3 7H9V8l4.34-4.34L12 9h9v2z"></path></svg></span><span id="goog-gt-thumbUpIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7v13h11c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM5 7H1v13h4V7z"></path></svg></span></button><button id="goog-gt-thumbDownButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Poor translation" aria-label="Poor translation" aria-pressed="false"><span id="goog-gt-thumbDownIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 24s7.09-6.85 7.17-7h5V4H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2zM17 6h3v9h-3V6zM3 13l3-7h9v10l-4.34 4.34L12 15H3v-2z"></path></svg></span><span id="goog-gt-thumbDownIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 24s7.09-6.85 7.17-7V4H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2zm16 0h4V4h-4v13z"></path></svg></span></button></div></div><div id="goog-gt-votingHiddenPane" class="VIpgJd-yAWNEb-hvhgNd-aXYTce"><form id="goog-gt-votingForm" action="http://translate.googleapis.com/translate_voting?client=te_lib" method="post" target="votingFrame" class="VIpgJd-yAWNEb-hvhgNd-aXYTce"><input type="text" name="sl" id="goog-gt-votingInputSrcLang"><input type="text" name="tl" id="goog-gt-votingInputTrgLang"><input type="text" name="query" id="goog-gt-votingInputSrcText"><input type="text" name="gtrans" id="goog-gt-votingInputTrgText"><input type="text" name="vote" id="goog-gt-votingInputVote"></form><iframe name="votingFrame" frameborder="0" src="./page5_files/saved_resource.html"></iframe></div></div></div><span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>

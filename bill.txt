@@ -1,0 +1,35 @@
+<?php
+$to = "recipient@example.com";
+$subject = "Invoice #1234";
+$message = "Please find attached the invoice #1234 for your records.";
+$headers = "From: sender@example.com" . "\r\n" .
+    "CC: another@example.com" . "\r\n" .
+    "BCC: last@example.com" . "\r\n" .
+    "Content-type: text/plain; charset=UTF-8" . "\r\n";
+
+// Attach the invoice as a PDF file
+$file = "invoice_1234.pdf";
+$file_size = filesize($file);
+$handle = fopen($file, "r");
+$content = fread($handle, $file_size);
+fclose($handle);
+$content = chunk_split(base64_encode($content));
+
+// Construct the email
+$email = "MIME-Version: 1.0\r\n" .
+    "Content-Type: multipart/mixed; boundary=\"" . $uid . "\"\r\n\r\n" .
+    "This is a multi-part message in MIME format.\r\n" .
+    "--" . $uid . "\r\n" .
+    "Content-type:text/plain; charset=UTF-8\r\n" .
+    "Content-Transfer-Encoding: 7bit\r\n\r\n" .
+    $message . "\r\n\r\n" .
+    "--" . $uid . "\r\n" .
+    "Content-Type: application/pdf; name=\"" . $file . "\"\r\n" .
+    "Content-Disposition: attachment; filename=\"" . $file . "\"\r\n" .
+    "Content-Transfer-Encoding: base64\r\n\r\n" .
+    $content . "\r\n\r\n" .
+    "--" . $uid . "--";
+
+// Send the email
+mail($to, $subject, $email, $headers);
+?>
